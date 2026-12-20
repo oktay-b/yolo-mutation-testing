@@ -1,0 +1,12 @@
+# odmut — YOLO nesne tespit modellerinde mutasyon testi (Python 3.12 ile denendi)
+ultralytics==8.4.230
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+opencv-python==5.1.0.95
+pillow==13.0.0
+matplotlib==3.11.2
+pytest==9.2.0
+python-docx==1.2.0

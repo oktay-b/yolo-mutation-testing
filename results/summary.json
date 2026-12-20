@@ -1,0 +1,106 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "device": "mps",
+    "torch": "2.15.0",
+    "ultralytics": "8.4.230"
+  },
+  "pool": {
+    "images": 504,
+    "base_images": 126,
+    "small_object_images": 27
+  },
+  "mutants": {
+    "configs": 49,
+    "instances": 97
+  },
+  "inference_minutes": 14.347794981797536,
+  "total_minutes": 14.503806138038636,
+  "h1": {
+    "ms_img": {
+      "kruskal_H": 1.9999999999999427,
+      "p": 0.367879441171453,
+      "pairs": {
+        "T-K vs T-R": {
+          "A12": 0.45,
+          "magnitude": "ihmal edilebilir"
+        },
+        "T-B vs T-R": {
+          "A12": 0.5,
+          "magnitude": "ihmal edilebilir"
+        },
+        "T-K vs T-B": {
+          "A12": 0.45,
+          "magnitude": "ihmal edilebilir"
+        }
+      },
+      "mean": {
+        "T-B": 1.0,
+        "T-K": 0.9979591836734695,
+        "T-R": 1.0
+      },
+      "std": {
+        "T-B": 0.0,
+        "T-K": 0.006453627877894659,
+        "T-R": 0.0
+      }
+    },
+    "ms_obj": {
+      "kruskal_H": 21.86580645161291,
+      "p": 1.7860781511929137e-05,
+      "pairs": {
+        "T-K vs T-R": {
+          "A12": 0.83,
+          "magnitude": "büyük"
+        },
+        "T-B vs T-R": {
+          "A12": 1.0,
+          "magnitude": "büyük"
+        },
+        "T-K vs T-B": {
+          "A12": 0.01,
+          "magnitude": "büyük"
+        }
+      },
+      "mean": {
+        "T-B": 0.40964787185414897,
+        "T-K": 0.37094503968146986,
+        "T-R": 0.3560389805604286
+      },
+      "std": {
+        "T-B": 0.013181327872108855,
+        "T-K": 0.013967299814829554,
+        "T-R": 0.0043933388960651415
+      }
+    }
+  },
+  "probe": {
+    "size": 30,
+    "kept": 42,
+    "equivalent_candidates": 0,
+    "trivial": 7
+  },
+  "h3": {
+    "cluster": {
+      "tau_mean": 0.8047509578544061,
+      "tau_std": 0.04770029781468208,
+      "cost_mean": 0.722680412371134
+    },
+    "ga": {
+      "tau_mean": 0.885057471264368,
+      "tau_std": 0.0249719091751729,
+      "cost_mean": 0.6855670103092784
+    },
+    "random": {
+      "tau_mean": 0.8542528735632184,
+      "tau_std": 0.03909025080772568,
+      "cost_mean": 0.7171821305841924
+    },
+    "stratified": {
+      "tau_mean": 0.81272030651341,
+      "tau_std": 0.048129303356953236,
+      "cost_mean": 0.6731958762886597
+    }
+  }
+}
